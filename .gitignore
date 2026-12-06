@@ -1,0 +1,17 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw GEO archives (re-downloadable via src/00_download_data.py)
+data/raw/
+
+# Local archives & OS files
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db

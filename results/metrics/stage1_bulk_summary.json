@@ -1,0 +1,75 @@
+{
+  "GSE116250": {
+    "n_samples": 64,
+    "conditions": {
+      "DCM": 37,
+      "NF": 14,
+      "ICM": 13
+    },
+    "n_raw_genes": 57974,
+    "n_dup_ensembl_collapsed": 125,
+    "n_mapped_hgnc": 34933,
+    "n_sentinel_cells_replaced": 656,
+    "n_dropped_nonfinite_genes": 63,
+    "dropped_nonfinite_genes_sample": [
+      "SAMD4A",
+      "NDUFS1",
+      "LIMCH1",
+      "TFRC",
+      "ACACB",
+      "TOP2B",
+      "NFE2L1",
+      "MYH7",
+      "NRP1",
+      "ARHGAP5",
+      "UQCC1",
+      "SLC7A6",
+      "PPP1R13L",
+      "PRKAR1A",
+      "HSPA8",
+      "FHL2",
+      "PRRC2C",
+      "TNNT2",
+      "LDB3",
+      "ACO1"
+    ],
+    "n_final_genes": 15280,
+    "icm_vs_nf_padj005": 6154,
+    "icm_vs_nf_padj005_lfc05": 3580,
+    "dcm_vs_nf_padj005": 5837,
+    "dcm_vs_nf_padj005_lfc05": 2073
+  },
+  "GSE29540": {
+    "platform": "GPL13218",
+    "n_arrays": 140,
+    "n_unique_patients": 35,
+    "patient_cpc_counts": {
+      "1": 11,
+      "2": 10,
+      "3": 5,
+      "4": 3,
+      "5": 6
+    },
+    "n_good_patients": 21,
+    "n_poor_patients": 14,
+    "n_raw_probes": 26520,
+    "p99_raw": 3.0940200000000186,
+    "n_probes_after_missing_filter": 13936,
+    "n_unique_hgnc_genes": 11154,
+    "slide_missing_pct": 3.642063065139988,
+    "patient_missing_pct": 0.11450088373165299,
+    "deg_padj005": 162,
+    "deg_pval005": 2154,
+    "deg_pval005_lfc03": 790
+  },
+  "GSE92696": {
+    "n_patients": 22,
+    "n_genes": 31297,
+    "p99_raw": 12.1437,
+    "cpc_counts": {
+      "1": 10,
+      "4": 4,
+      "5": 8
+    }
+  }
+}

@@ -1,0 +1,5 @@
+model,train_roc_auc_mean,train_roc_auc_sd,val_roc_auc_mean,val_roc_auc_sd,overfitting_gap,train_balanced_acc_mean,train_balanced_acc_sd,val_balanced_acc_mean,val_balanced_acc_sd,val_pr_auc_mean,val_pr_auc_sd,val_f1_mean,val_f1_sd,patient_oof_roc_auc,patient_oof_pr_auc,patient_oof_balanced_acc,ann_stopped_epochs_per_fold,ann_total_iterations_per_fold
+"Logistic Regression (L2, C=0.1)",1.0,0.0,0.6994,0.1633,0.3006,1.0,0.0,0.6271,0.0775,0.697,0.1707,0.5115,0.1748,0.6803,0.6557,0.631,N/A,N/A
+Random Forest (max_depth=3),1.0,0.0,0.7896,0.117,0.2104,0.9971,0.0036,0.6458,0.1029,0.7732,0.127,0.5673,0.1848,0.7619,0.7,0.6429,N/A,N/A
+Linear SVM (C=0.1),1.0,0.0,0.6362,0.2,0.3638,1.0,0.0,0.6067,0.104,0.6054,0.2346,0.4781,0.2523,0.6497,0.6379,0.631,N/A,N/A
+Artificial Neural Network (ANN),0.9854,0.0105,0.7904,0.0664,0.195,0.9349,0.0303,0.6813,0.0617,0.7881,0.0626,0.6189,0.0563,0.7143,0.6443,0.7024,"[17, 18, 34, 31, 20]","[102, 108, 204, 186, 120]"

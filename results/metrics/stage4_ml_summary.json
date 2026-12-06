@@ -1,0 +1,98 @@
+{
+  "n_stress_genes_in_gse29540": 450,
+  "n_slides": 140,
+  "n_unique_patients": 35,
+  "cv_scheme": "5-fold StratifiedGroupKFold grouped by patient_id (zero patient leakage)",
+  "naive_leaky_logreg_auc_audit": 0.9649,
+  "winning_model": "Artificial Neural Network (ANN)",
+  "winning_val_roc_auc": 0.7904,
+  "permutation_control": {
+    "label": "100 permutation trials (random gene-set negative control)",
+    "n_trials": 100,
+    "random_mean_auc": 0.8079,
+    "random_sd_auc": 0.0377,
+    "empirical_p_value": 0.7228
+  },
+  "external_validation": {
+    "cohort": "GSE92696",
+    "model": "Artificial Neural Network (ANN)",
+    "n_patients": 22,
+    "n_shared_stress_genes": 450,
+    "external_roc_auc": 0.6167,
+    "external_pr_auc": 0.6644,
+    "external_balanced_acc": 0.65,
+    "external_f1": 0.6
+  },
+  "top_10_shap_genes": [
+    {
+      "rank": 1,
+      "human_gene": "SDF2L1",
+      "mean_abs_shap": 0.01912792611734143,
+      "mean_signed_shap": 0.00013846269409571374,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 2,
+      "human_gene": "SNRPD2",
+      "mean_abs_shap": 0.014780355085219656,
+      "mean_signed_shap": 0.0004403984307178429,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 3,
+      "human_gene": "RPL39",
+      "mean_abs_shap": 0.014562559600121209,
+      "mean_signed_shap": -0.0007343358593061566,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 4,
+      "human_gene": "TRIB2",
+      "mean_abs_shap": 0.013829066291717547,
+      "mean_signed_shap": 0.000628256458523018,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 5,
+      "human_gene": "CCR2",
+      "mean_abs_shap": 0.01322348148013199,
+      "mean_signed_shap": 4.349208653106221e-05,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 6,
+      "human_gene": "MIF",
+      "mean_abs_shap": 0.012889272628152476,
+      "mean_signed_shap": -0.0001159971862632249,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 7,
+      "human_gene": "TGFBI",
+      "mean_abs_shap": 0.012811507158247488,
+      "mean_signed_shap": 0.00030629712023905344,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 8,
+      "human_gene": "EFHD1",
+      "mean_abs_shap": 0.01231818269838446,
+      "mean_signed_shap": -0.0017757308619496014,
+      "effect_direction": "Higher expr -> Poor CPC"
+    },
+    {
+      "rank": 9,
+      "human_gene": "SNRPF",
+      "mean_abs_shap": 0.012191894161514939,
+      "mean_signed_shap": 1.6025969359491554e-05,
+      "effect_direction": "Lower expr -> Poor CPC"
+    },
+    {
+      "rank": 10,
+      "human_gene": "FGL2",
+      "mean_abs_shap": 0.011883664353808854,
+      "mean_signed_shap": -0.00035091674799332396,
+      "effect_direction": "Lower expr -> Poor CPC"
+    }
+  ]
+}

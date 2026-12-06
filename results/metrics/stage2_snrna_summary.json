@@ -1,0 +1,68 @@
+{
+  "qc_and_clustering": {
+    "n_nuclei_before_qc": 99154,
+    "n_nuclei_after_qc": 97553,
+    "umi_p99_cutoff": 17205.05078125,
+    "n_genes_after_qc": 24888,
+    "kmeans_k_values": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "kmeans_inertias": [
+      13738874.0,
+      11539050.0,
+      10067266.0,
+      9056601.0,
+      7912544.0,
+      7087095.5,
+      6769107.0
+    ],
+    "kmeans_silhouettes": [
+      0.3685327172279358,
+      0.40133070945739746,
+      0.44141051173210144,
+      0.4510478377342224,
+      0.46264341473579407,
+      0.4800477623939514,
+      0.44658133387565613
+    ],
+    "selected_k": 9,
+    "leiden_n_clusters": 16,
+    "kmeans_vs_leiden_ari": 0.748908718646788,
+    "cluster_to_cell_type": {
+      "0": "Endothelial",
+      "1": "Cardiomyocytes",
+      "2": "Fibroblasts",
+      "3": "Macrophages/Immune",
+      "4": "Smooth Muscle/Pericytes",
+      "5": "Endothelial",
+      "6": "Fibroblasts",
+      "7": "Endothelial",
+      "8": "Macrophages/Immune"
+    },
+    "cell_type_counts": {
+      "Endothelial": 33339,
+      "Cardiomyocytes": 26020,
+      "Fibroblasts": 21383,
+      "Macrophages/Immune": 11584,
+      "Smooth Muscle/Pericytes": 5227
+    }
+  },
+  "stress_signature": {
+    "n_strict_mouse_unique": 1210,
+    "used_exploratory_tier": false,
+    "n_candidate_mouse_genes": 1210,
+    "n_mapped_human_genes": 958,
+    "mapping_rate_pct": 79.17,
+    "mapping_method": "mygene_homologene",
+    "n_human_strict": 958,
+    "n_human_exploratory": 0,
+    "n_human_up": 512,
+    "n_human_down": 446
+  }
+}
