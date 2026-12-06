@@ -31,8 +31,9 @@ python -m ipykernel install --user --name=stress-cardiac-venv --display-name="Py
 ```
 
 ## Key Deliverables
+- `notebooks/00_Complete_End_to_End_Pipeline.ipynb`: **Single master notebook containing ALL pipeline code (Stages 0–5), verified tables, and all 16 figures in one place.**
 - `src/00_download_data.py` – `src/05_alphafold_audit.py`: Complete reproducible pipeline scripts.
-- `notebooks/01_Bulk_EDA.ipynb` – `notebooks/05_AlphaFold_and_Audit.ipynb`: Executed VS Code notebooks (`stress-cardiac-venv`).
+- `notebooks/01_Bulk_EDA.ipynb` – `notebooks/05_AlphaFold_and_Audit.ipynb`: Per-stage executed VS Code notebooks (`stress-cardiac-venv`).
 - `results/figures/`: All 16 publication-grade 300-DPI PNG figures (`01`–`14`, including `05a`, `05b`, `11b`).
 - `results/responsible_ai_audit.md`: Responsible AI, overfitting, tissue-discordance, and clinical-safety audit.
 - `docs/DECODING_AND_RECTIFICATION_GUIDE.md`: Plain-English decoder, results dashboard, rectification checklist, and 10-question viva bank.
