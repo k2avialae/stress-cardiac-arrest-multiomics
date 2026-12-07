@@ -1,0 +1,2 @@
+SHAP_Rank,Gene_Symbol,UniProt_ID,Protein_Name,Residue_Length,Mean_pLDDT,Pct_VeryHigh_gt90,Pct_Confident_gt70,Pct_Disordered_lt50,PDB_File
+1,NDN,Q99608,Necdin,321,66.86,2.8,52.3,29.3,results/metrics/AF-Q99608-F1-model_v6.pdb

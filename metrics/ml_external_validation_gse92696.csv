@@ -1,0 +1,6 @@
+Model,External_GSE92696_ROC_AUC,External_GSE92696_BalAcc
+Logistic Regression,0.7333333333333333,0.6583333333333333
+"K-Nearest Neighbors (K-NN, k=5)",0.525,0.45
+Decision Tree,0.5416666666666666,0.55
+Random Forest,0.7333333333333333,0.65
+Artificial Neural Network (ANN),0.7000000000000001,0.725

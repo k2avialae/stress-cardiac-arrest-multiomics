@@ -1,0 +1,9 @@
+Test,Cohort,Metric,Effect_Size,P_Value,Verdict_alpha_0.05
+Fisher Overlap: Stress vs GSE116250 ICM DEGs,GSE116250 (Heart),Overlap=66/260 (BG=11032),OR = 1.123,0.23029453045230577,FAIL TO REJECT H0 (Not Significant)
+Fisher Overlap: Stress vs GSE116250 DCM DEGs,GSE116250 (Heart),Overlap=62/260 (BG=11032),OR = 2.266,2.019373267247775e-07,REJECT H0 (Significant)
+Fisher Overlap: Stress vs GSE116250 Failing Heart (ICM|DCM) DEGs,GSE116250 (Heart),Overlap=80/260 (BG=11032),OR = 1.340,0.020213720953015452,REJECT H0 (Significant)
+Fisher Overlap: Stress vs GSE29540 Blood Nominal DEGs (p<0.05),GSE29540 (Blood),Overlap=22/239 (BG=8475),OR = 1.049,0.4507945044567183,FAIL TO REJECT H0 (Not Significant)
+Linear Regression: PC1 Injury Axis ~ Chronic Stress Score,"GSE116250 (Heart, n=64)","slope=59.61, intercept=-0.00",R^2 = 0.0719 (r = 0.268),0.03218863340983955,REJECT H0 (Significant)
+Mann-Whitney U: Stress Score (Failing ICM+DCM vs NF),"GSE116250 (Heart, n=64)",U = 478.0,Delta Median = +0.108,0.03839668278299345,REJECT H0 (Significant)
+Mann-Whitney U: Stress Score (ICM vs NF),"GSE116250 (Heart, n=27)",U = 142.0,Delta Median = +0.155,0.014262982670900436,REJECT H0 (Significant)
+Mann-Whitney U: Stress Score (Poor CPC 3-5 vs Good CPC 1-2),"GSE29540 (Blood, n=35)",U = 128.0,Delta Median = -0.068,0.5333322297688673,FAIL TO REJECT H0 (Not Significant)
