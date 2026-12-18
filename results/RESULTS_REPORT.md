@@ -62,24 +62,24 @@ Significant GO Biological Process terms passing BH-FDR $< 0.05$:
 ### Task A — Human Heart Tissue (`GSE116250`, $n = 64$, 260 External Stress Orthologs, 5-Fold Stratified CV)
 *(Source: `results/metrics/ml_benchmark_heart_gse116250.csv`)*
 
-| Model | Train ROC-AUC (Mean ± SD) | Val ROC-AUC (Mean ± SD) | Overfitting Gap ($\Delta$) | Train Bal. Acc | Val Bal. Acc (Mean ± SD) | OOF ROC-AUC |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Logistic Regression (L2, C=0.1)** | 1.0000 ± 0.0000 | **1.0000 ± 0.0000** | +0.0000 | 1.0000 | **1.0000 ± 0.0000** | 1.0000 |
-| **Artificial Neural Network (ANN)** | 1.0000 ± 0.0000 | **1.0000 ± 0.0000** | +0.0000 | 0.9975 | **0.9800 ± 0.0245** | 1.0000 |
-| **Random Forest (`max_depth=3`)** | 1.0000 ± 0.0000 | **1.0000 ± 0.0000** | +0.0000 | 1.0000 | 0.9333 ± 0.1333 | 1.0000 |
-| **K-Nearest Neighbors (K-NN, $k=7$)** | 1.0000 ± 0.0000 | **1.0000 ± 0.0000** | +0.0000 | 1.0000 | 0.8000 ± 0.1944 | 0.9986 |
-| **Decision Tree (`max_depth=3`)** | 0.9950 ± 0.0027 | 0.8933 ± 0.1268 | +0.1017 | 0.9775 | 0.8667 ± 0.1054 | 0.9071 |
+| Model | Train ROC-AUC | Val ROC-AUC (Mean ± SD) | Gap ($\Delta$) | Val Bal. Acc | OOF Sens / Spec | OOF F1 | OOF CM (`TN/FP/FN/TP`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Logistic Regression (L2, C=0.1)** | 1.000 ± 0.000 | **1.000 ± 0.000** | +0.000 | **1.000 ± 0.000** | **100.0% / 100.0%** | **1.000** | `14/0/0/50` |
+| **Artificial Neural Network (ANN)** | 1.000 ± 0.000 | **1.000 ± 0.000** | +0.000 | **0.980 ± 0.024** | 96.0% / 100.0% | 0.980 | `14/0/2/48` |
+| **Random Forest (`max_depth=3`)** | 1.000 ± 0.000 | **1.000 ± 0.000** | +0.000 | 0.933 ± 0.133 | 100.0% / 85.7% | 0.980 | `12/2/0/50` |
+| **K-Nearest Neighbors (K-NN, $k=7$)** | 1.000 ± 0.000 | **1.000 ± 0.000** | +0.000 | 0.800 ± 0.194 | 100.0% / 64.3% | 0.952 | `9/5/0/50` |
+| **Decision Tree (`max_depth=3`)** | 0.995 ± 0.003 | 0.893 ± 0.127 | +0.102 | 0.867 ± 0.105 | 90.0% / 85.7% | 0.928 | `12/2/5/45` |
 
 ### Task B — Human Post-Cardiac Arrest Blood (`GSE29540`, $n = 35$ Unique Patients, 239 External Stress Orthologs, 5-Fold `StratifiedGroupKFold`) + Independent External Validation (`GSE92696`, $n = 22$)
 *(Sources: `results/metrics/ml_benchmark_blood_gse29540.csv`, `results/metrics/ml_external_validation_gse92696.csv`)*
 
-| Model | Train ROC-AUC (Mean ± SD) | Val ROC-AUC (Mean ± SD) | Overfitting Gap ($\Delta$) | Val Bal. Acc (Mean ± SD) | External `GSE92696` ROC-AUC | External `GSE92696` Bal. Acc |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Logistic Regression (L2, C=0.1)** | 1.0000 ± 0.0000 | **0.8500 ± 0.1106** | +0.1500 | **0.7250 ± 0.1225** | **0.7333** | 0.6583 |
-| **Artificial Neural Network (ANN)** | 0.9351 ± 0.1011 | **0.8333 ± 0.1491** | **+0.1018** | 0.6000 ± 0.0677 | **0.7000** | **0.7250** |
-| **K-Nearest Neighbors (K-NN, $k=5$)** | 1.0000 ± 0.0000 | 0.7917 ± 0.1708 | +0.2083 | 0.5833 ± 0.0745 | 0.5250 | 0.4500 |
-| **Random Forest (`max_depth=3`)** | 1.0000 ± 0.0000 | 0.7100 ± 0.1834 | +0.2900 | 0.6917 ± 0.0972 | **0.7333** | 0.6500 |
-| **Decision Tree (`max_depth=3`)** | 0.9680 ± 0.0123 | 0.6450 ± 0.1397 | +0.3230 | 0.5600 ± 0.0933 | 0.5417 | 0.5500 |
+| Model | Task B Train → Val AUC | Gap ($\Delta$) | Task B OOF Sens / Spec (F1) | Ext. `GSE92696` AUC | Ext. Bal. Acc | Ext. Sens / Spec (F1) | Ext. CM (`TN/FP/FN/TP`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Logistic Regression (L2, C=0.1)** | 1.000 → **0.850 ± 0.111** | +0.150 | **71.4% / 76.2% (0.690)** | **0.733** | 0.658 | 41.7% / 90.0% (0.556) | `9/1/7/5` |
+| **Artificial Neural Network (ANN)** | 0.935 → **0.833 ± 0.149** | **+0.102** | 78.6% / 38.1% (0.579) | **0.700** | **0.725** | **75.0% / 70.0% (0.750)** | `7/3/3/9` |
+| **K-Nearest Neighbors (K-NN, $k=5$)** | 1.000 → 0.792 ± 0.171 | +0.208 | 28.6% / 90.5% (0.400) | 0.525 | 0.450 | 0.0% / 90.0% (0.000) | `9/1/12/0` |
+| **Random Forest (`max_depth=3`)** | 1.000 → 0.710 ± 0.183 | +0.290 | 64.3% / 76.2% (0.643) | **0.733** | 0.650 | 50.0% / 80.0% (0.600) | `8/2/6/6` |
+| **Decision Tree (`max_depth=3`)** | 0.968 → 0.645 ± 0.140 | +0.323 | 50.0% / 61.9% (0.483) | 0.542 | 0.550 | 50.0% / 60.0% (0.545) | `6/4/6/6` |
 
 ### 100-Trial Random Gene-Set Permutation Control (`results/metrics/permutation_control_summary.csv`)
 
@@ -114,7 +114,11 @@ Significant GO Biological Process terms passing BH-FDR $< 0.05$:
 
 ---
 
-## 6. Visual Gallery — All 14 Publication-Quality Figures Explained in Plain English
+## 6. Visual Gallery — All 15 Publication-Quality Figures Explained in Plain English
+
+### Figure 00 — End-to-End Computational Pipeline & Data Preparation Overview
+![Pipeline Workflow Overview](figures/00_pipeline_workflow_overview.png)  
+**What this picture shows:** A bird's-eye architectural roadmap of all six stages connecting our four public NCBI GEO cohorts—starting from raw data acquisition and strict data-hygiene auditing, through single-nucleus unsupervised clustering and pseudobulk feature engineering, to formal $H_0$ hypothesis testing, leakage-free 5-model AI/ML + ANN cross-validation/external testing, and finally SHAP + AlphaFold 3D structural interpretation.
 
 ### Figure 01 — Bulk Transcriptomics PCA with Eigenvalues (`GSE116250` & `GSE29540`)
 ![PCA with Eigenvalues for Bulk Cohorts](figures/01_pca_eigenvalues_bulk.png)  

@@ -1,6 +1,7 @@
-anndata==0.13.5
+anndata==0.14.0
 annotated-types==0.8.0
 anyio==4.16.0
+appnope==1.0.0
 argon2-cffi==25.1.0
 argon2-cffi-bindings==26.2.0
 array-api-compat==1.16.0
@@ -23,9 +24,9 @@ debugpy==1.8.22
 defusedxml==0.7.1
 donfig==0.8.1.post1
 executing==2.3.0
-fast-array-utils==1.5.1
+fast-array-utils==1.6.0
 fastjsonschema==2.22.3
-filelock==4.2.4
+filelock==4.3.3
 fonttools==4.69.1
 formulaic==1.2.2
 formulaic-contrasts==1.0.0
@@ -39,7 +40,6 @@ h5py==3.16.0
 httpcore==1.0.9
 httpx==0.29.0
 idna==3.21
-igraph==1.0.0
 interface_meta==2.0.1
 ipykernel==7.4.0
 ipython==9.19.1
@@ -69,9 +69,9 @@ jupyterlab_widgets==3.0.17
 kiwisolver==1.5.1
 lark==1.3.1
 legacy-api-wrap==1.5
-leidenalg==0.12.0
 llvmlite==0.50.0
-MarkupSafe==3.0.3
+lxml==6.2.1
+MarkupSafe==3.0.4
 matplotlib==3.11.2
 matplotlib-inline==0.2.2
 mistune==3.4.0
@@ -98,6 +98,7 @@ patsy==1.0.3
 pexpect==4.9.0
 pillow==13.0.0
 platformdirs==4.14.9
+pooch==1.9.0
 prometheus_client==0.26.0
 prompt_toolkit==3.0.53
 psutil==7.2.2
@@ -114,6 +115,7 @@ pyparsing==3.3.3
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-json-logger==4.2.0
+python-pptx==1.0.2
 PyYAML==6.0.4
 pyzmq==27.3.0
 referencing==0.37.0
@@ -122,7 +124,7 @@ rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
-scanpy==1.12.6
+scanpy==1.13.0
 scikit-learn==1.9.1
 scipy==1.18.1
 scverse-misc==0.1.9
@@ -140,10 +142,9 @@ statsmodels==0.15.0
 stdlib-list==0.12.0
 sympy==1.14.0
 terminado==0.18.1
-texttable==1.7.4
 threadpoolctl==3.8.0
 tinycss2==1.5.1
-torch==2.15.0+cpu
+torch==2.15.0
 tornado==6.6.2
 tqdm==4.70.1
 traitlets==5.16.1
@@ -157,7 +158,7 @@ wcwidth==0.9.6
 webcolors==25.10.0
 webencodings==0.6.1
 websocket-client==1.9.2
-wheel==0.48.0
 widgetsnbextension==4.0.16
-wrapt==2.5.2
+wrapt==2.6.0.dev1
+xlsxwriter==3.3.6
 zarr==3.4.2

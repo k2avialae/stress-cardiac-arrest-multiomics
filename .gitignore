@@ -1,17 +1,15 @@
-# Python virtual environments & caches
+# Virtual environments & Python caches
 .venv/
-venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.pytest_cache/
 
-# Raw GEO archives (re-downloadable via src/00_download_data.py)
+# Raw public GEO downloads (large binaries; auto-downloaded by Section 0 of the notebook)
 data/raw/
 
-# Local archives & OS files
-*.zip
-*.tar
-*.tar.gz
+# Portable zip bundle (rebuilt locally)
+stress_cardiac_deliverables.zip
+
+# OS files
 .DS_Store
 Thumbs.db

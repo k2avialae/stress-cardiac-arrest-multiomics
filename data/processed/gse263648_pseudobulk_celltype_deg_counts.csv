@@ -1,0 +1,8 @@
+compartment,genes_tested,n_sig_total,n_up,n_down
+Overall_Heart,18157,529,252,277
+Cardiomyocytes,15124,551,209,342
+Fibroblasts,14000,146,67,79
+Endothelial,13664,221,112,109
+Macrophages/Immune,13431,169,54,115
+Smooth Muscle/Pericytes,3633,13,4,9
+Epicardial,13147,9,6,3

@@ -1,0 +1,6 @@
+Model,External_GSE92696_ROC_AUC,External_GSE92696_BalAcc,External_Sensitivity,External_Specificity,External_F1,External_CM_TN_FP_FN_TP
+Logistic Regression,0.7333333333333333,0.6583333333333333,0.4166666666666667,0.9,0.5555555555555556,9/1/7/5
+"K-Nearest Neighbors (K-NN, k=5)",0.525,0.45,0.0,0.9,0.0,9/1/12/0
+Decision Tree,0.5416666666666666,0.55,0.5,0.6,0.5454545454545454,6/4/6/6
+Random Forest,0.7333333333333333,0.65,0.5,0.8,0.6,8/2/6/6
+Artificial Neural Network (ANN),0.7000000000000001,0.725,0.75,0.7,0.75,7/3/3/9
