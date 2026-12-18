@@ -7,7 +7,7 @@
 
 Chronic stress elevates sudden cardiac arrest risk, yet the cell-type-specific molecular bridge linking sustained stress to human myocardial failure and post-arrest outcomes remains unclear. Integrating four public NCBI GEO datasets without synthetic data, we analyzed 97,553 mouse left-ventricle single nuclei (GSE263648; 4 Control vs. 4 chronic stress), human failing myocardium (GSE116250, n=64), and post-cardiac arrest peripheral blood (GSE29540, n=35 unique patients; external validation GSE92696, n=22). Using PCA, K-Means (k=8), UMAP, and pseudobulk PyDESeq2, cardiomyocytes showed the strongest stress remodeling (551 DEGs), yielding 381 human orthologs significantly enriched in human dilated cardiomyopathy (OR=2.27, p=2.02e-7) and linearly predicting myocardial injury PC1 (p=0.032). Regularized Logistic Regression and a PyTorch Artificial Neural Network achieved 0.850 and 0.833 cross-validated blood ROC-AUC (0.733 and 0.700 external AUC), while SHAP and AlphaFold prioritized stress hubs (NDN, PI16, AK9).
 
-*(Standalone submission copy saved in [`ABSTRACT.md`](ABSTRACT.md); 14-slide 15-minute paced exam presentation saved in [`Stress_Cardiac_Arrest_Presentation.pptx`](Stress_Cardiac_Arrest_Presentation.pptx).)*
+*(Standalone submission copy saved in [`ABSTRACT.md`](ABSTRACT.md); 16-slide 14.5-minute paced exam presentation with code snippets & all 15 figures saved in [`Stress_Cardiac_Arrest_Presentation.pptx`](Stress_Cardiac_Arrest_Presentation.pptx); complete 23-page start-to-end research, code, script & 4-level Q&A dossier saved in [`Stress_Cardiac_Arrest_Complete_Dossier.pdf`](Stress_Cardiac_Arrest_Complete_Dossier.pdf).)*
 
 ---
 
@@ -15,14 +15,14 @@ Chronic stress elevates sudden cardiac arrest risk, yet the cell-type-specific m
 
 | Mandatory Component (Rubric Marks) | Where Covered in Code, Report & Presentation |
 | :--- | :--- |
-| **Abstract (< 150 words)** | [`ABSTRACT.md`](ABSTRACT.md) (**131 words**), `README.md`, and Notebook Title Cell |
-| **1. Biological Problem & Rationale for AI/ML (5 Marks)** | Notebook Title Cell + **PPT Slide 2** (clinical burden, $H_0$/$H_1$, why $p \gg n$ & single-cell manifolds require AI/ML) |
-| **2. Dataset Selection & Description (5 Marks)** | Notebook Title Table & Section 0 Audit + **PPT Slide 3** (all 4 GEO sources, data types, $n$, $p$, labels, hygiene audits) |
-| **3. Computational Pipeline & Data Preparation (5 Marks)** | Notebook Sections 0–2 + `results/figures/00_pipeline_workflow_overview.png` + **PPT Slides 4–6** |
-| **4. AI/ML Algorithm Selection & Justification (5 Marks)** | Notebook Section 4 Comparative Table + **PPT Slide 8** (5 regularized models justified against unregularized/deep/RBF alternatives) |
-| **5. Implementation, Training & Overfitting Audit (5 Marks)** | Notebook Section 4 Code & Specs Table + **PPT Slides 9–11** (ANN architecture, weighted `BCEWithLogitsLoss`, Adam, Dropout `0.4`, early stopping, `StratifiedGroupKFold`, external `GSE92696`, 100-trial permutation, Train vs. Val gaps, Sensitivity/Specificity/F1) |
-| **6. Results & Biological Interpretation (10 Marks)** | Notebook Sections 3–6 + `results/RESULTS_REPORT.md` + **PPT Slides 7, 10–13** (Fisher DCM $p=2.02\times 10^{-7}$, Linear Reg $p=0.0322$, GO pathways, SHAP hubs `NDN`/`PI16`/`AK9`, AlphaFold `Q99608`, Responsible AI audit) |
-| **Q&A & Time Limit (10 Marks; 15 min PPT + 5 min Q&A)** | **PPT Slides 1–14** timed cleanly to **14.5 minutes** (speaker notes per slide; safely below the 18-min 0-mark Q&A cliff) + **10 Viva Q&As** below |
+| **Abstract (< 150 words)** | [`ABSTRACT.md`](ABSTRACT.md) (**131 words**), `README.md`, Notebook Title Cell, and Dossier Page 1 |
+| **1. Biological Problem & Rationale for AI/ML (5 Marks)** | Notebook Title Cell + **PPT Slide 2** + **Dossier Part I** (clinical burden, $H_0$/$H_1$, why $p \gg n$ & single-cell manifolds require AI/ML) |
+| **2. Dataset Selection & Description (5 Marks)** | Notebook Title Table & Section 0 Audit + **PPT Slide 3** + **Dossier Part II** (all 4 GEO sources, data types, $n$, $p$, labels, sentinel & dye-swap hygiene code) |
+| **3. Computational Pipeline & Data Preparation (5 Marks)** | Notebook Sections 0–2 + `results/figures/00_pipeline_workflow_overview.png` + **PPT Slides 4–8** + **Dossier Parts II–III** (all 16 code cells explained) |
+| **4. AI/ML Algorithm Selection & Justification (5 Marks)** | Notebook Section 4 Comparative Table + **PPT Slide 10** + **Dossier Part III** (5 regularized models justified against unregularized/deep/RBF alternatives) |
+| **5. Implementation, Training & Overfitting Audit (5 Marks)** | Notebook Section 4 Code & Specs Table + **PPT Slides 11–13** + **Dossier Part III–IV** (ANN architecture & code, weighted `BCEWithLogitsLoss`, Adam, Dropout `0.4`, early stopping, `StratifiedGroupKFold`, external `GSE92696`, 100-trial permutation, Train vs. Val gaps, Sensitivity/Specificity/F1) |
+| **6. Results & Biological Interpretation (10 Marks)** | Notebook Sections 3–6 + `results/RESULTS_REPORT.md` + **PPT Slides 9, 12–15** + **Dossier Part IV** (all 15 figures, Fisher DCM $p=2.02\times 10^{-7}$, Linear Reg $p=0.0322$, GO pathways, scaled SHAP hubs `NDN`/`PI16`/`AK9`, AlphaFold `Q99608`, Responsible AI audit) |
+| **Q&A & Time Limit (10 Marks; 15 min PPT + 5 min Q&A)** | **PPT Slides 1–16** timed cleanly to **14.5 minutes** (speaker notes per slide; safely below the 18-min 0-mark Q&A cliff) + **Dossier Part V** (word-for-word timed script) + **Dossier Part VI** (24-question 4-level Viva Q&A Bank) |
 
 ---
 
@@ -73,7 +73,8 @@ Using **four independent, verified public NCBI GEO datasets** spanning 97,553 si
 ```text
 Stress_cardiac_AI_ML_class/
 ├── Stress_Cardiac_Arrest_Complete_Pipeline.ipynb   # Single master executable notebook (Sections 0–7)
-├── Stress_Cardiac_Arrest_Presentation.pptx         # 14-slide 15-minute paced exam PPT with speaker notes
+├── Stress_Cardiac_Arrest_Presentation.pptx         # 16-slide 14.5-min paced exam PPT (all 15 figs + 7 code boxes)
+├── Stress_Cardiac_Arrest_Complete_Dossier.pdf      # 23-page research dossier, code walkthrough, script & 4-level Q&A
 ├── ABSTRACT.md                                     # Verified 131-word (<150 words) formal abstract
 ├── README.md                                       # This guide
 ├── requirements.txt                                # Frozen Python >= 3.12 dependencies
