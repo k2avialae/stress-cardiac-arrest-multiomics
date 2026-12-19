@@ -7,7 +7,7 @@
 
 Chronic stress elevates sudden cardiac arrest risk, yet the cell-type-specific molecular bridge linking sustained stress to human myocardial failure and post-arrest outcomes remains unclear. Integrating four public NCBI GEO datasets without synthetic data, we analyzed 97,553 mouse left-ventricle single nuclei (GSE263648; 4 Control vs. 4 chronic stress), human failing myocardium (GSE116250, n=64), and post-cardiac arrest peripheral blood (GSE29540, n=35 unique patients; external validation GSE92696, n=22). Using PCA, K-Means (k=8), UMAP, and pseudobulk PyDESeq2, cardiomyocytes showed the strongest stress remodeling (551 DEGs), yielding 381 human orthologs significantly enriched in human dilated cardiomyopathy (OR=2.27, p=2.02e-7) and linearly predicting myocardial injury PC1 (p=0.032). Regularized Logistic Regression and a PyTorch Artificial Neural Network achieved 0.850 and 0.833 cross-validated blood ROC-AUC (0.733 and 0.700 external AUC), while SHAP and AlphaFold prioritized stress hubs (NDN, PI16, AK9).
 
-*(Standalone submission copy saved in [`ABSTRACT.md`](ABSTRACT.md); 16-slide 14.5-minute paced exam presentation with code snippets & all 15 figures saved in [`Stress_Cardiac_Arrest_Presentation.pptx`](Stress_Cardiac_Arrest_Presentation.pptx); complete 23-page start-to-end research, code, script & 4-level Q&A dossier saved in [`Stress_Cardiac_Arrest_Complete_Dossier.pdf`](Stress_Cardiac_Arrest_Complete_Dossier.pdf).)*
+*(Standalone submission copy saved in [`ABSTRACT.md`](ABSTRACT.md); 16-slide 14.5-minute paced exam presentation with code snippets & all 15 figures saved in [`Stress_Cardiac_Arrest_Presentation.pptx`](Stress_Cardiac_Arrest_Presentation.pptx); complete 26-page start-to-end research, code, script & 4-level Q&A dossier saved in [`Stress_Cardiac_Arrest_Complete_Dossier.pdf`](Stress_Cardiac_Arrest_Complete_Dossier.pdf).)*
 
 ---
 
@@ -74,7 +74,7 @@ Using **four independent, verified public NCBI GEO datasets** spanning 97,553 si
 Stress_cardiac_AI_ML_class/
 ├── Stress_Cardiac_Arrest_Complete_Pipeline.ipynb   # Single master executable notebook (Sections 0–7)
 ├── Stress_Cardiac_Arrest_Presentation.pptx         # 16-slide 14.5-min paced exam PPT (all 15 figs + 7 code boxes)
-├── Stress_Cardiac_Arrest_Complete_Dossier.pdf      # 23-page research dossier, code walkthrough, script & 4-level Q&A
+├── Stress_Cardiac_Arrest_Complete_Dossier.pdf      # 26-page research dossier, code walkthrough, script & 4-level Q&A
 ├── ABSTRACT.md                                     # Verified 131-word (<150 words) formal abstract
 ├── README.md                                       # This guide
 ├── requirements.txt                                # Frozen Python >= 3.12 dependencies
